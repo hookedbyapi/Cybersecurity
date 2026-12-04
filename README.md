@@ -1,5 +1,5 @@
 # 🛡️ Cybersecurity
-A collection of hands-on labs I've built to develop a better understanding of how systems and networks are monitored, compromised, and defended.
+A collection of hands-on labs I'm building to develop a better understanding of how systems and networks are monitored, compromised, and defended.
 
 Each lab includes configuration, troubleshooting, and investigation notes, screenshots, and lessons learned.
 
