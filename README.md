@@ -7,8 +7,8 @@ Each lab includes configuration, troubleshooting, and investigation notes, scree
 
 | Category | Description |
 |:--|:--|
-| [SIEM & Detection Engineering](SIEM-Detection-Engineering/README.md) | Log collection and analysis, security monitoring, alert triage, detection rules, and threat hunting |
-| [Endpoint Security](Endpoint-Security/README.md) | Process analysis, authentication activity, persistence mechanisms, EDR, and basic malware analysis |
+| [SIEM & Detection Engineering](SIEM-Detection-Engineering/README.md) | Log collection and analysis, security monitoring, alert triage, detection rules, SOAR, and threat hunting |
+| [Endpoint Security](Endpoint-Security/README.md) | Process analysis, authentication activity, persistence mechanisms, AV/EDR, and basic malware analysis |
 | [Network Traffic Analysis](Network-Traffic-Analysis/README.md) | Packet inspection, protocol behaviour, suspicious traffic patterns, and IDS/IPS |
 | [Phishing & Threat Intelligence](Phishing-Threat-Intelligence/README.md) | Email analysis and authentication, suspicious URLs and attachments, and IOC enrichment |
 | [Digital Forensics & Incident Response](Digital-Forensics-Incident-Respone/README.md) | Evidence collection, memory and disk forensics, timeline reconstruction, incident investigation, and containment |
