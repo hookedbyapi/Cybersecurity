@@ -1,31 +1,14 @@
-# 🧠 Cybersecurity Portfolio
-Structured technical write-ups based on completed rooms and modules from TryHackMe, Hack The Box, and other cybersecurity training platforms. Each write-up includes key concepts, screenshots, and a concise takeaway.
+# 🛡️ Cybersecurity Portfolio
+A collection of hands-on labs I've built to develop a better understanding of how systems and networks are monitored, compromised, and defended.
 
-## 📂 TryHackMe
+Each lab includes configuration, troubleshooting and investigation notes, screenshots, and lessons learned.
 
-| Module | Description |
+## 📂 Labs
+
+| Category | Description |
 |:--|:--|
-| [Cybersecurity 101](Cybersecurity-101) | Windows & Linux fundamentals, SIEM, Active Directory, cryptography, defensive security |
-| [SOC Level 1](SOC-Level-1) | Splunk & Elastic, EDR, alert Triage, log Analysis, phishing, MITRE ATT&CK |
-
-<!--
-## 📂 Hack The Box
-
-| Module | Description |
-|:--|:--|
-
----
--->
-## 🚀 Progress
-
-| Module | Status | Current Topic |
-|:--|:--|:--|
-| Cybersecurity 101 | 🟡 In Progress | Windows Fundamentals 1 |
-| SOC Level 1 | ⚪ Planned | - |
-
-## 🎯 Goals
-
-- Develop a strong understanding of core cybersecurity concepts
-- Strengthen proficiency in Windows, Linux, and networking
-- Gain hands-on experience with defensive security tools and SOC workflows
-- Practice documenting security findings through clear, structured write-ups
+| [SIEM & Detection Engineering](SIEM & Detection Engineering/README.md) | Windows 11 VM, user accounts, snapshots, file permissions, Event Viewer, system tools |
+| [Endpoint Security](Endpoint Security/README.md) | User and license management, groups, admin roles, Exchange Online, shared mailboxes |
+| [Network Traffic Analysis](Active-Directory/README.md) | Domain controller setup, users and groups, OUs, GPOs, password resets, PowerShell |
+| [Phishing & Threat Intelligence](Endpoint Security/README.md) | User and license management, groups, admin roles, Exchange Online, shared mailboxes |
+| [Digital Forensics & Incident Response](Active-Directory/README.md) | Domain controller setup, users and groups, OUs, GPOs, password resets, PowerShell |
